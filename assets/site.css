@@ -921,6 +921,7 @@ summary:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
 .current-case-still img { height:440px; object-fit:contain; }
 .current-case-still figcaption { padding:12px; border-top:1px solid var(--line); color:var(--muted); font:10px/1.5 Consolas,monospace; letter-spacing:.1em; }
 .dispatch-signup { position:relative; display:grid; grid-template-columns:minmax(0,1.02fr) minmax(360px,.98fr); gap:clamp(22px,4vw,52px); align-items:center; padding:clamp(24px,3.2vw,40px); border-color:rgba(166,190,176,.22); background:radial-gradient(650px 380px at 12% 10%,rgba(127,154,141,.12),transparent 62%),linear-gradient(135deg,rgba(18,24,24,.96),rgba(8,11,14,.97)); }
+.dispatch-signup { scroll-margin-top:84px; }
 .dispatch-copy { position:relative; }
 .dispatch-copy .file-number { display:flex; align-items:center; gap:10px; margin:0; }
 .dispatch-signal { width:7px; height:7px; border-radius:50%; background:#c9ded1; box-shadow:0 0 0 4px rgba(201,222,209,.06),0 0 16px rgba(201,222,209,.55); }

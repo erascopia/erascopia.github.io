@@ -408,6 +408,13 @@
     </section>
 <footer class="footer"><p>PANIC OPERATOR · Some recordings are never fully explained.</p><p class="footer-note">Fictional CCTV archive. You decide what happened.</p><div class="section-actions"><a href="/archive.html">Archive</a><a href="/#sounds">Transmissions</a><a href="/#apps">iOS App</a><a href="/panic_operator_privacy_policy.html">Privacy Policy</a><a href="/panic_operator_terms_of_use.html">Terms of Use</a></div></footer></main>
   <script>
+    const scrollToCurrentFragment = () => {
+      if (!window.location.hash) return;
+      const target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+    window.addEventListener('load', () => requestAnimationFrame(scrollToCurrentFragment));
+    window.addEventListener('hashchange', scrollToCurrentFragment);
     document.querySelectorAll('.site-menu a').forEach(link => {
       link.addEventListener('click', () => link.closest('details').removeAttribute('open'));
     });
