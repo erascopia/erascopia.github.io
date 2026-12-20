@@ -54,7 +54,7 @@ button {font:inherit;color:inherit;cursor:pointer}
   .nav a.nav-join {margin:0}
 }
 .feature {position:relative;isolation:isolate;display:grid;align-items:center;min-height:clamp(450px,40vw,580px);scroll-margin-top:70px}
-.feature figure {position:absolute;inset:0 calc(50% - 50vw) 0 30%;margin:0;overflow:hidden;z-index:-1}
+.feature figure {position:absolute;inset:0 calc(50% - 50vw) 0 49%;margin:0;overflow:hidden;z-index:-1}
 .feature figure:after,.frame:after {content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(transparent 0 3px,#0002 3px 4px)}
 .feature figure:after {background:linear-gradient(90deg,var(--bg),transparent 52%),linear-gradient(0deg,var(--bg),transparent 30%),repeating-linear-gradient(transparent 0 3px,#0002 3px 4px)}
 .feature img,.feature video,.library .frame img,.frame video {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;transition:opacity .35s,transform .5s}
