@@ -70,6 +70,9 @@ button {font:inherit;color:inherit;cursor:pointer}
 .signal,.feature small,.filters button,.sealed-preview strong {font:12px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--accent)}
 .signal:before {margin-right:10px}
 .feature h1 {font:800 clamp(58px,6.6vw,96px)/.94 var(--sans);letter-spacing:-.065em;margin:20px 0;text-wrap:balance}
+@media(min-width:1800px) {
+  :root {--max:1600px}
+}
 .hook {font:clamp(17px,1.5vw,21px)/1.5 var(--sans);color:#d4dbd7;max-width:40ch}
 .feature-actions {margin:28px 0 18px;gap:24px;font-size:15px;font-weight:600}
 .feature small {font-size:10px;color:var(--muted-2)}
